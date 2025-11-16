@@ -1,15 +1,24 @@
+let img;
+let index = 0
+
+function preload(){
+    
+    img = loadImage("assets/pallas_cat.jpg")
+}
+
 function setup(){
 
-    createCanvas(512,410)
+    createCanvas(512, 410)
 }
-let cat;
-function preload(){
 
-    let cat = loadImage("assets/palla_cat.jpg")
-}
+
 
 function draw(){
+    
+    if(index < 820){
 
+        index++
+    }
     imageMode(CENTER)
-    image(cat, width/2, height/2)
+    image(img, width/2, height/2, width + index, height + index)
 }
